@@ -4,6 +4,12 @@ Learn GPU microarchitecture by building small, verifiable hardware blocks.
 This is an independent teaching project inspired by
 [Vortex GPGPU](https://github.com/vortexgpgpu/vortex).
 
+## Architecture
+
+Read the [high-level architecture](docs/architecture.md) first. It defines the
+software stack, proposed SIMT core, memory and verification contracts. All
+modules in the development roadmap build toward this design.
+
 ## Milestone 0.1 — Two-warp round-robin selector
 
 One SystemVerilog module, one C++ behavioral model and a common test suite.
