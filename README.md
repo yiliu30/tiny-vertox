@@ -45,9 +45,9 @@ pushed to a GitHub repository with Actions enabled.
 ### Initial validation
 
 - C++ model: passed 10,133 checked cycles with GCC 14.2.
-- SystemVerilog lint and simulation: pending. Verilator is absent from the
-  initial development environment. No claim of RTL/model equivalence has
-  been made yet.
+- SystemVerilog lint and simulation: passed in [GitHub Actions](https://github.com/yiliu30/tiny-vertox/actions/runs/51912738289).
+  The RTL and C++ model agreed for all 10,133 checked cycles.
+  Verification covers the current two-warp selector and its test cases.
 - Upstream Vortex integration and hardware synthesis: pending.
 - No upstream GPU code has been copied into this project.
 
