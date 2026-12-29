@@ -1,4 +1,4 @@
-# Tiny Vertox
+# Tiny Vortex
 
 Learn GPU microarchitecture by building small, verifiable hardware blocks.
 This is an independent teaching project inspired by
